@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "discoverykafka"
+version = "0.1.0"
+description = "Service discovery, serverless cold/warm and cost, and a Kafka-style log with partitions, offsets, replay, and replication as tested, offline code (standard library only)."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools]
+packages = ["discoverykafka"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
